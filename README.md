@@ -28,8 +28,8 @@ The system uses an RTC module to track time, an LCD to display information, LEDs
 | Reminder | Scheduled Time |
 |----------|----------------|
 |  Morning |    08:00 AM    |
-| Afternoon|    04:00 PM    |
-|   Night  |    06:26 PM    |
+| Afternoon|    16:00 PM    |
+|   Night  |    20:26 PM    |
 
 ## Working Principle
 1. The RTC module provides the current time.
